@@ -4,7 +4,6 @@
 
 A production-ready Box Custom Skill that automatically processes video and audio files with AI-powered transcription, summarization, and keyword extraction. When users upload media files to Box, this skill provides instant, comprehensive analysis displayed as interactive cards in the Box interface.
 
-![Box Skills Demo](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
 ![Cloud Run](https://img.shields.io/badge/Google%20Cloud-Run-orange)
 ![OpenAI](https://img.shields.io/badge/OpenAI-Whisper%20%26%20GPT--4-purple)
@@ -234,3 +233,9 @@ For issues and questions:
 ---
 
 **Built with ❤️ for the Box ecosystem** 
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
